@@ -1,0 +1,13 @@
+#Node
+
+qrform-frontend/node_modules
+qrform-frontend/build
+
+qrform/target
+qrform/.classpath
+qrform/.project
+qrform/.settings
+
+qrform-frontend/.env
+
+.DS_Store
